@@ -1,0 +1,92 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #14161a;
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 640px;
+    margin: 60px auto;
+    background: #1e2128;
+    border-radius: 12px;
+    padding: 32px 40px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 28px;
+}
+
+.subtitle {
+    color: #9aa0aa;
+    margin-bottom: 24px;
+}
+
+.search-form {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+select {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #3a3f4b;
+    background: #262b33;
+    color: #f0f0f0;
+    font-size: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #e63946;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #c92c39;
+}
+
+.error {
+    color: #f4a5a5;
+}
+
+.recommendations {
+    list-style: none;
+    padding: 0;
+    margin-top: 12px;
+}
+
+.recommendations li {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background: #262b33;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+}
+
+.movie-title {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.movie-genres {
+    color: #9aa0aa;
+    font-size: 13px;
+}
+
+.movie-score {
+    color: #7fd18a;
+    font-size: 12px;
+}
